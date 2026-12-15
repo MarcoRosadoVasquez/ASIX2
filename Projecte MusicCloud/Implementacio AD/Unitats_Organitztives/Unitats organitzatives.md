@@ -45,15 +45,15 @@ MusicCloud
 
 Aquesta UO serà el contenidor principal de l’estructura de l’empresa.
 
-
-```New-ADOrganizationalUnit -Name "MusicCloud" -Path "DC=musiccloud,DC=local"```
+`New-ADOrganizationalUnit -Name "MusicCloud" -Path "DC=musiccloud,DC=local"`
 
 ![get-help](./Imatges/1.png)
 
-```Get-ADOrganizationalUnit -Filter \* | Select-Object Name```
+`Get-ADOrganizationalUnit -Filter \* | Select-Object Name`
 
 ![get-help](./Imatges/1.2.png)
-```
+
+````
 
 ## Part 2. Creació de les UO de primer nivell
 
@@ -63,7 +63,8 @@ Dins de la UO `MusicCloud`, creeu les UO següents:
 Usuaris
 Equips
 Grups
-```
+````
+
 ![get-help](./Imatges/2.png)
 
 ## Part 3. Creació de les UO de departaments
@@ -80,7 +81,6 @@ Direccio
 
 ![get-help](./Imatges/3.png)
 
-
 ## Part 4. Creació de les UO d’equips
 
 Dins de la UO `Equips`, creeu les UO següents:
@@ -89,6 +89,7 @@ Dins de la UO `Equips`, creeu les UO següents:
 Clients
 Servidors
 ```
+
 ![get-help](./Imatges/4.png)
 
 ## Part 5. Verificació
@@ -96,6 +97,8 @@ Servidors
 Executeu una consulta que mostri totes les unitats organitzatives del domini.
 
 La sortida ha de mostrar, com a mínim, les UO creades en aquesta pràctica.
+
+![get-help](./Imatges/5.png)
 
 ## Part 6. Preguntes
 
