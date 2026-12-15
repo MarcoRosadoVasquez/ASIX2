@@ -78,6 +78,9 @@ Sistemes
 Direccio
 ```
 
+![get-help](./Imatges/3.png)
+
+
 ## Part 4. Creació de les UO d’equips
 
 Dins de la UO `Equips`, creeu les UO següents:
