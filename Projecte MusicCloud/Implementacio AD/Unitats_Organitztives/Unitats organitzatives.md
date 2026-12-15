@@ -89,6 +89,7 @@ Dins de la UO `Equips`, creeu les UO següents:
 Clients
 Servidors
 ```
+![get-help](./Imatges/4.png)
 
 ## Part 5. Verificació
 
