@@ -64,6 +64,7 @@ Usuaris
 Equips
 Grups
 ```
+![get-help](./Imatges/2.png)
 
 ## Part 3. Creació de les UO de departaments
 
