@@ -106,19 +106,19 @@ Responeu breument:
 
 1. Per què és útil crear una UO principal anomenada `MusicCloud`?
 
-
+```És útil perquè permet tenir tots els elements relacionats amb l'empresa dins d'una mateixa estructura. Això facilita l'organització i l'administració dels objectes d'Active Directory.```
 
 2. Per què se separen `Usuaris`, `Equips` i `Grups`?
 
-
+```Perquè cada OU conté un tipus d'objecte diferent. D'aquesta manera podem administrar els usuaris, els equips i els grups per separat, aplicar permisos i polítiques diferents i tenir una estructura més ordenada.```
 
 3. Per què els departaments s’han creat dins de `Usuaris`?
 
-
+```Perquè volem organitzar els comptes dels treballadors segons el departament al qual pertanyen. Això facilita la gestió dels usuaris i permet aplicar polítiques específiques a cada departament.```
 
 4. Per què no és recomanable deixar tots els usuaris dins del contenidor `Users`?
 
-
+```Perquè el contenidor Users és un contenidor predeterminat i no permet crear-hi subunitats organitzatives. En canvi, les OU permeten crear estructures personalitzades, delegar tasques administratives i aplicar polítiques de grup (GPO).```
 
 ## Part 7. Creació scripts
 
@@ -126,3 +126,4 @@ Responeu breument:
 - 7.2. Crea un script que crei l'OU principal (musiccloud).
 - 7.3. Crea un script que crei l'OU principal i les OUs descendents: Usuaris, Equips i Grups
 - 7.4. Crea un script que creï l'OU principal si no existeix i que creï únicament les UO descendents que encara no existeixin. El script s'ha de poder executar més d'una vegada sense generar errors ni duplicar objectes.
+
