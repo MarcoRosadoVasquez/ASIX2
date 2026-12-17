@@ -105,9 +105,20 @@ La sortida ha de mostrar, com a mínim, les UO creades en aquesta pràctica.
 Responeu breument:
 
 1. Per què és útil crear una UO principal anomenada `MusicCloud`?
+
+
+
 2. Per què se separen `Usuaris`, `Equips` i `Grups`?
+
+
+
 3. Per què els departaments s’han creat dins de `Usuaris`?
+
+
+
 4. Per què no és recomanable deixar tots els usuaris dins del contenidor `Users`?
+
+
 
 ## Part 7. Creació scripts
 
